@@ -8,3 +8,7 @@ Dynamic is a ***kind***
 
 ### Inseparable whole
  1. Game
+
+### Causal relations
+ 1. Created by [[mechanics|mechanic]]
+ 2. Evoke [[aestethic|aestethic]] responses
