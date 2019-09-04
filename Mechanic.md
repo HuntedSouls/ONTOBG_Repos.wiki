@@ -3,7 +3,7 @@ The MDA definition for games is:
 
 ---
 
-Mechanic is a *kind*
+Mechanic is a ***kind***
 
 ### Inseparable wholes
 1. [[Game]]
