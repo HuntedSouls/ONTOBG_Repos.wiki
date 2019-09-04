@@ -11,4 +11,4 @@ Dynamic is a ***kind***
 
 ### Causal relations
  1. Created by [[mechanics|mechanic]]
- 2. Evoke [[aestethic|aestethic]] responses
+ 2. Evoke [[aesthetic|aesthetic]] responses
