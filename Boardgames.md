@@ -1,3 +1,3 @@
-Boardgames are actualy generalized in this onthology to any analogic game. Including popular modern boardgame as well as traditional playing cards or mimics and tag. It comprehends most form of activity that can be named as [game].
+Boardgames are actualy generalized in this onthology to any analogic game. Including popular modern boardgame as well as traditional playing cards or mimics and tag. It comprehends most form of activity that can be named as [[game]].
 
-What is a [game] can be hard to explain and even formaly define. This onthology propose a understanding based on the MDA framerwork which propose games to be a conjunction of [mechanic], [dynamic] and [aesthetic]
+What is a [[game]] can be hard to explain and even formaly define. This onthology propose a understanding based on the MDA framerwork which propose games to be a conjunction of [[mechanics|mechanic]], [[dynamics|dynamic]] and [[aesthetics|aestethic]].
