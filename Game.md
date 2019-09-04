@@ -2,10 +2,9 @@ Defining a game is a complicated task and not on the purpose of this onthology. 
 
 ---
 
-Game is a *kind*
+Game is a ***kind***
 
-## Composed by
 ### Essential parts: 
-1. Inseparable [[Mechanic]]
-2. Inseparable [[Dynamic]]
-3. Inseparable [[Aesthetic]]
+1. [[Mechanic]]
+2. [[Dynamic]]
+3. [[Aesthetic]]
