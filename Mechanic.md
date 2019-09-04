@@ -7,3 +7,6 @@ Mechanic is a ***kind***
 
 ### Inseparable wholes
 1. [[Game]]
+
+### Causal relations
+ 1. affords [[dynamics|dynamic]].
