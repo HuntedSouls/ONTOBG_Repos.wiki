@@ -1,4 +1,4 @@
-MDA's definition for mechanics:
+MDA's definition for mechanics is:
 > The particular components of the games, at the level of data repre-sentation and algorithms.
 
 ---
