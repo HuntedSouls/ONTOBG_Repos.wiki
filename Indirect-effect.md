@@ -4,4 +4,4 @@ Indirect effect is a ***kind*** which represents the [[dynamic]] of using an act
 1. [[Intention of use]]
 
 ### Generalizes
-1 . [[Acquire information]]
+1. [[Acquire information]]
