@@ -4,7 +4,7 @@ Defining a game is a complicated task and not on the purpose of this onthology. 
 
 Game is a ***kind***
 
-### Essential parts: 
-1. [[Mechanic]]
-2. [[Dynamic]]
-3. [[Aesthetic]]
+### Parts: 
+1. Essentially has [[Mechanic]]
+2. Essentially has [[Dynamic]]
+3. Essentially has [[Aesthetic]]
