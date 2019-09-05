@@ -5,8 +5,9 @@ MDA's definition for aestethic is:
 
 Aestethic is a ***kind***
 
-### Inseparable wholes
-1. [[Game]]
+### Wholes
+1. Is Inseparable from [[Game]]
 
 ### Causal relations
-1. Emerges from [[dynamics|dynamic]]
+1. Is a cause of [[dynamics|dynamic]]
+2. Is a consequence of [[dynamics|dynamic]]
