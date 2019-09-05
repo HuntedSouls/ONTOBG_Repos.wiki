@@ -9,4 +9,5 @@ Mechanic is a ***kind***
 1. [[Game]]
 
 ### Causal relations
- 1. Affords [[dynamics|dynamic]].
+ 1. Is a cause of [[dynamics|dynamic]]
+ 2. Is a consequence of [[dynamics|dynamic]]
