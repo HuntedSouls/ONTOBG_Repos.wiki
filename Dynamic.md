@@ -10,5 +10,7 @@ Dynamic is a ***kind***
  1. Game
 
 ### Causal relations
- 1. Created by [[mechanics|mechanic]]
- 2. Evoke [[aesthetic|aesthetic]] responses
+ 1. Is a cause of [[mechanics|mechanic]]
+ 2. Is a cause of [[aesthetic|aesthetic]] 
+ 3. Is a consequence of [[mechanics|mechanic]]
+ 4. Is a consequence of [[aesthetic|aesthetic]]
